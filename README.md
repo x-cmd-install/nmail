@@ -14,13 +14,13 @@ x install nmail
 
 ## Code insight
 
-Total: **328,861** lines of code across **1347** files in the top 5 languages.
+Total: **330,186** lines of code across **1405** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 170,100 | 14,608 | 39,184 | 410 |
-| CHeader | 97,364 | 30,592 | 16,738 | 665 |
-| Cpp | 28,132 | 2,303 | 4,644 | 129 |
+| CHeader | 97,850 | 30,780 | 16,911 | 694 |
+| Cpp | 28,907 | 2,607 | 4,935 | 158 |
 | CppHeader | 13,045 | 6,280 | 2,611 | 95 |
 | Sh | 4,088 | 819 | 723 | 48 |
 
@@ -41,18 +41,18 @@ Total: **328,861** lines of code across **1347** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 25 · **Open PRs**: 0 · **Closed issues**: 135 · **Open issues**: 0 · **Commits**: 730
+- **Releases**: 54 · **Merged PRs**: 25 · **Open PRs**: 0 · **Closed issues**: 135 · **Open issues**: 0 · **Commits**: 739
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 0 | 0 | 0 | 0 | 46 |
-| last60d | 2026-09-29 | 1 | 0 | 0 | 0 | 0 | 49 |
-| 90d | 2026-08-30 | 2 | 2 | 0 | 0 | 0 | 52 |
-| last180d | 2026-06-01 | 5 | 2 | 0 | 0 | 0 | 77 |
-| 360d | 2025-12-03 | 9 | 2 | 0 | 6 | 0 | 99 |
-| last720d | 2024-12-08 | 16 | 5 | 0 | 11 | 0 | 146 |
+| 30d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 55 |
+| last60d | 2026-09-30 | 1 | 0 | 0 | 0 | 0 | 58 |
+| 90d | 2026-08-31 | 2 | 2 | 0 | 0 | 0 | 61 |
+| last180d | 2026-06-02 | 5 | 2 | 0 | 0 | 0 | 86 |
+| 360d | 2025-12-04 | 9 | 2 | 0 | 6 | 0 | 108 |
+| last720d | 2024-12-09 | 16 | 5 | 0 | 11 | 0 | 155 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for nmail lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:14:03Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:08:22Z._
