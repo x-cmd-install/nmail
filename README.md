@@ -14,13 +14,13 @@ x install nmail
 
 ## Code insight
 
-Total: **330,186** lines of code across **1405** files in the top 5 languages.
+Total: **330,281** lines of code across **1406** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 170,100 | 14,608 | 39,184 | 410 |
-| CHeader | 97,850 | 30,780 | 16,911 | 694 |
-| Cpp | 28,907 | 2,607 | 4,935 | 158 |
+| CHeader | 97,859 | 30,781 | 16,912 | 694 |
+| Cpp | 28,978 | 2,626 | 4,962 | 159 |
 | CppHeader | 13,045 | 6,280 | 2,611 | 95 |
 | Sh | 4,088 | 819 | 723 | 48 |
 
@@ -32,27 +32,27 @@ Total: **330,186** lines of code across **1405** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.17.26` (2026-11-21)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-05
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 270 · **Forks**: 18 · **Open issues**: 135 · **Contributors**: 9
+- **Stars**: 271 · **Forks**: 18 · **Open issues**: 135 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 135 · **Open issues**: 0 · **Commits**: 739
+- **Releases**: 54 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 135 · **Open issues**: 0 · **Commits**: 743
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 0 | 1 | 0 | 0 | 55 |
-| last60d | 2026-10-05 | 1 | 0 | 1 | 0 | 0 | 58 |
-| 90d | 2026-09-05 | 2 | 1 | 1 | 0 | 0 | 61 |
-| last180d | 2026-06-07 | 5 | 2 | 1 | 0 | 0 | 86 |
-| 360d | 2025-12-09 | 9 | 2 | 1 | 6 | 0 | 108 |
-| last720d | 2024-12-14 | 16 | 5 | 1 | 11 | 0 | 155 |
+| 30d | 2026-11-05 | 1 | 2 | 0 | 0 | 0 | 59 |
+| last60d | 2026-10-06 | 1 | 2 | 0 | 0 | 0 | 62 |
+| 90d | 2026-09-06 | 2 | 3 | 0 | 0 | 0 | 65 |
+| last180d | 2026-06-08 | 5 | 4 | 0 | 0 | 0 | 90 |
+| 360d | 2025-12-10 | 9 | 4 | 0 | 6 | 0 | 112 |
+| last720d | 2024-12-15 | 16 | 6 | 0 | 10 | 0 | 159 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for nmail lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:10:11Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:56:01Z._
