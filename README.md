@@ -47,12 +47,12 @@ Total: **330,281** lines of code across **1406** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 2 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 2 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 3 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 5 | 4 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 9 | 4 | 0 | 6 | 0 | 0 |
-| last720d | 2024-12-16 | 16 | 6 | 0 | 10 | 0 | 159 |
+| 30d | 2026-11-07 | 1 | 2 | 0 | 0 | 0 | 42 |
+| last60d | 2026-10-08 | 1 | 2 | 0 | 0 | 0 | 62 |
+| 90d | 2026-09-08 | 2 | 3 | 0 | 0 | 0 | 63 |
+| last180d | 2026-06-10 | 5 | 4 | 0 | 0 | 0 | 90 |
+| 360d | 2025-12-12 | 9 | 4 | 0 | 6 | 0 | 112 |
+| last720d | 2024-12-17 | 16 | 6 | 0 | 10 | 0 | 159 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for nmail lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:06:14Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:36:33Z._
