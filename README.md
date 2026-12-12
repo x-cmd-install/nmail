@@ -14,13 +14,13 @@ x install nmail
 
 ## Code insight
 
-Total: **330,281** lines of code across **1406** files in the top 5 languages.
+Total: **330,285** lines of code across **1406** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 170,100 | 14,608 | 39,184 | 410 |
-| CHeader | 97,859 | 30,781 | 16,912 | 694 |
-| Cpp | 28,978 | 2,626 | 4,962 | 159 |
+| CHeader | 97,860 | 30,781 | 16,912 | 694 |
+| Cpp | 28,981 | 2,627 | 4,964 | 159 |
 | CppHeader | 13,045 | 6,280 | 2,611 | 95 |
 | Sh | 4,088 | 819 | 723 | 48 |
 
@@ -31,8 +31,8 @@ Total: **330,281** lines of code across **1406** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v5.17.26` (2026-11-21)
-- **Last commit**: 2026-12-05
+- **Latest**: `v5.18.25` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 7
 
 ## Popularity
@@ -41,30 +41,30 @@ Total: **330,281** lines of code across **1406** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 135 · **Open issues**: 0 · **Commits**: 743
+- **Releases**: 55 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 135 · **Open issues**: 0 · **Commits**: 744
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 2 | 0 | 0 | 0 | 42 |
-| last60d | 2026-10-12 | 1 | 2 | 0 | 0 | 0 | 62 |
-| 90d | 2026-09-12 | 2 | 2 | 0 | 0 | 0 | 63 |
-| last180d | 2026-06-14 | 5 | 4 | 0 | 0 | 0 | 90 |
-| 360d | 2025-12-16 | 9 | 4 | 0 | 6 | 0 | 112 |
-| last720d | 2024-12-21 | 16 | 6 | 0 | 10 | 0 | 159 |
+| 30d | 2026-11-12 | 2 | 2 | 0 | 0 | 0 | 43 |
+| last60d | 2026-10-13 | 2 | 2 | 0 | 0 | 0 | 63 |
+| 90d | 2026-09-13 | 3 | 2 | 0 | 0 | 0 | 64 |
+| last180d | 2026-06-15 | 6 | 4 | 0 | 0 | 0 | 91 |
+| 360d | 2025-12-17 | 10 | 4 | 0 | 6 | 0 | 113 |
+| last720d | 2024-12-22 | 17 | 6 | 0 | 10 | 0 | 160 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nmail-5.17.26-linux-arm64-glibc.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.17.26/nmail-5.17.26-linux-arm64-glibc.tar.gz) | 5.8 MiB | `native/linux/arm64` |
-| [nmail-5.17.26-linux-arm64-musl.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.17.26/nmail-5.17.26-linux-arm64-musl.tar.gz) | 6.1 MiB | `native/linux/arm64/musl` |
-| [nmail-5.17.26-linux-x86_64-glibc.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.17.26/nmail-5.17.26-linux-x86_64-glibc.tar.gz) | 6.1 MiB | `native/linux/x64` |
-| [nmail-5.17.26-linux-x86_64-musl.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.17.26/nmail-5.17.26-linux-x86_64-musl.tar.gz) | 6.0 MiB | `native/linux/x64/musl` |
-| [nmail-5.17.26-macos-arm64.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.17.26/nmail-5.17.26-macos-arm64.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
-| [sha256sums.txt](https://github.com/d99kris/nmail/releases/download/v5.17.26/sha256sums.txt) | 608 B | `other` |
-| [symbols-5.17.26.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.17.26/symbols-5.17.26.tar.gz) | 12.6 MiB | `native/unknown` |
+| [nmail-5.18.25-linux-arm64-glibc.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-linux-arm64-glibc.tar.gz) | 5.9 MiB | `native/linux/arm64` |
+| [nmail-5.18.25-linux-arm64-musl.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-linux-arm64-musl.tar.gz) | 6.2 MiB | `native/linux/arm64/musl` |
+| [nmail-5.18.25-linux-x86_64-glibc.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-linux-x86_64-glibc.tar.gz) | 6.3 MiB | `native/linux/x64` |
+| [nmail-5.18.25-linux-x86_64-musl.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-linux-x86_64-musl.tar.gz) | 6.1 MiB | `native/linux/x64/musl` |
+| [nmail-5.18.25-macos-arm64.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-macos-arm64.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [sha256sums.txt](https://github.com/d99kris/nmail/releases/download/v5.18.25/sha256sums.txt) | 608 B | `other` |
+| [symbols-5.18.25.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.18.25/symbols-5.18.25.tar.gz) | 15.0 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for nmail lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:16:18Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:46:19Z._
