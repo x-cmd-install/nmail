@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6192858,
       "digest": "sha256:8a6e2de63d02657b858db1a6d94642af99546043daa8d56abf680bc5a454c5d0",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-12T02:58:38Z",
       "updated_at": "2026-12-12T02:58:39Z",
       "browser_download_url": "https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-linux-arm64-glibc.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6543510,
       "digest": "sha256:78f843ed7d121ea64a4266243a734062426188de158a8e3e2f9484f0f7cddfd3",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-12T02:58:38Z",
       "updated_at": "2026-12-12T02:58:38Z",
       "browser_download_url": "https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-linux-arm64-musl.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6570557,
       "digest": "sha256:a482c0df56db4c492d87df1822b3f23a355ea61299ce85727d107a4b3621a260",
-      "download_count": 24,
+      "download_count": 27,
       "created_at": "2026-12-12T02:58:38Z",
       "updated_at": "2026-12-12T02:58:38Z",
       "browser_download_url": "https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-linux-x86_64-glibc.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6439384,
       "digest": "sha256:2c3f973553588bbc1a60ee29d7fbe1dffe3ff1de55f7b853fc5fe20effac68d7",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-12T02:58:38Z",
       "updated_at": "2026-12-12T02:58:39Z",
       "browser_download_url": "https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-linux-x86_64-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4740788,
       "digest": "sha256:24a345bc16a195b4fff08d238ccafe3941172a955ac66278adc0de49addfbb7a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-12T02:58:38Z",
       "updated_at": "2026-12-12T02:58:39Z",
       "browser_download_url": "https://github.com/d99kris/nmail/releases/download/v5.18.25/nmail-5.18.25-macos-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 608,
       "digest": "sha256:0fffc3fa2dac5ed5e449187a3a09db7ab37ff008629626c09a06c4f5bd38850a",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-12T02:58:38Z",
       "updated_at": "2026-12-12T02:58:38Z",
       "browser_download_url": "https://github.com/d99kris/nmail/releases/download/v5.18.25/sha256sums.txt"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 15682166,
       "digest": "sha256:fe019b9c5be72abd48664544ba6b89e5a37794cd26389939159200f76cf4760c",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-12T02:58:38Z",
       "updated_at": "2026-12-12T02:58:39Z",
       "browser_download_url": "https://github.com/d99kris/nmail/releases/download/v5.18.25/symbols-5.18.25.tar.gz"
