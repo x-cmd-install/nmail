@@ -275,9 +275,9 @@
   srcname: nmail
   binname: nmail
   visiblename: nmail
-  version: 5.17.26
-  origversion: 5.17.26-1
-  status: outdated
+  version: 5.18.25
+  origversion: 5.18.25-1
+  status: newest
   summary: Terminal-based email client
   maintainers:
     - carlosal1015@aur
@@ -343,3 +343,39 @@
     - MIT
   categories:
     - mail
+- repo: vaur
+  srcname: nmail
+  binname: nmail
+  visiblename: nmail
+  version: 5.18.25
+  origversion: 5.18.25-1
+  status: newest
+  summary: Terminal-based email client
+  maintainers:
+    - carlosal1015@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: nmail-bin
+  binname: nmail-bin
+  visiblename: nmail-bin
+  version: 5.18.25
+  origversion: 5.18.25-1
+  status: newest
+  summary: Terminal-based email client for Linux and macOS with IMAP and SMTP support (prebuilt)
+  maintainers:
+    - fr0stb1rd@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: nmail-git
+  binname: nmail-git
+  visiblename: nmail-git
+  version: r584.05c7a04
+  origversion: r584.05c7a04-1
+  status: rolling
+  summary: Terminal-based email client, git version
+  maintainers:
+    - graysky@aur
+  licenses:
+    - MIT
