@@ -47,12 +47,12 @@ Total: **330,285** lines of code across **1406** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 2 | 0 | 0 | 0 | 28 |
-| last60d | 2026-10-24 | 2 | 2 | 0 | 0 | 0 | 60 |
-| 90d | 2026-09-24 | 3 | 2 | 0 | 0 | 0 | 63 |
-| last180d | 2026-06-26 | 6 | 4 | 0 | 0 | 0 | 91 |
-| 360d | 2025-12-28 | 9 | 4 | 0 | 6 | 0 | 113 |
-| last720d | 2025-01-02 | 16 | 5 | 0 | 10 | 0 | 156 |
+| 30d | 2026-11-24 | 1 | 2 | 0 | 0 | 0 | 28 |
+| last60d | 2026-10-25 | 2 | 2 | 0 | 0 | 0 | 60 |
+| 90d | 2026-09-25 | 3 | 2 | 0 | 0 | 0 | 63 |
+| last180d | 2026-06-27 | 6 | 4 | 0 | 0 | 0 | 91 |
+| 360d | 2025-12-29 | 9 | 4 | 0 | 6 | 0 | 113 |
+| last720d | 2025-01-03 | 16 | 5 | 0 | 10 | 0 | 156 |
 
 ## Release assets
 
@@ -66,6 +66,15 @@ Total: **330,285** lines of code across **1406** files in the top 5 languages.
 | [sha256sums.txt](https://github.com/d99kris/nmail/releases/download/v5.18.25/sha256sums.txt) | 608 B | `other` |
 | [symbols-5.18.25.tar.gz](https://github.com/d99kris/nmail/releases/download/v5.18.25/symbols-5.18.25.tar.gz) | 15.0 MiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **31** distros on [repology.org](https://repology.org/project/nmail). **5** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `5.18.25` | ✅ latest |
+| Alpine edge | `5.12.6` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for nmail lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nmail` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +84,4 @@ Install metadata for nmail lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:15:34Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:16:58Z._
